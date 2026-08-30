@@ -1,0 +1,30 @@
+[
+    {
+        "codigo": "004",
+        "nombre": "CASUELA",
+        "categoria": "COMIDA",
+        "precio": 4.3,
+        "stock": 10
+    },
+    {
+        "codigo": "001",
+        "nombre": "HAMBURGUESA",
+        "categoria": "COMIDA",
+        "precio": 3.2,
+        "stock": 6
+    },
+    {
+        "codigo": "002",
+        "nombre": "PIZZA",
+        "categoria": "COMIDA",
+        "precio": 1.78,
+        "stock": 6
+    },
+    {
+        "codigo": "003",
+        "nombre": "ARROZ MARINERO",
+        "categoria": "COMIDA",
+        "precio": 9.0,
+        "stock": 10
+    }
+]
